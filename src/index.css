@@ -1,0 +1,74 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #020617;
+    color: #cbd5e1;
+    overflow-x: hidden;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  button,
+  a,
+  input,
+  select {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.min-h-app {
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.h-app {
+  height: 100vh;
+  height: 100dvh;
+}
+
+.safe-top {
+  padding-top: max(16px, env(safe-area-inset-top));
+}
+
+.safe-bottom {
+  padding-bottom: max(16px, env(safe-area-inset-bottom));
+}
+
+.tap-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.swipe-radial-bg {
+  background-image: radial-gradient(
+    ellipse 85% 42% at 50% 0%,
+    rgba(99, 102, 241, 0.16),
+    rgba(15, 23, 42, 0.4) 55%,
+    transparent 85%
+  );
+}
+
+.sweep-gradient-overlay {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(2, 6, 23, 0.85) 35%,
+    rgba(15, 23, 42, 0.95) 50%,
+    rgba(2, 6, 23, 0.85) 65%,
+    transparent 100%
+  );
+}
+
+.virtual-grid-viewport {
+  max-height: 24rem;
+}
